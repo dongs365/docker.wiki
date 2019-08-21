@@ -1,1 +1,1 @@
-kubeadm config images list|shuf -n1
+kubeadm config images list | shuf -n1
