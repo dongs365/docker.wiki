@@ -1,1 +1,1 @@
-0001
+kubeadm config images list|shuf -n1
